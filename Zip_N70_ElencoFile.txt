@@ -17,6 +17,7 @@ git_PUSH.BAT
 git_RICOSTRUISCI_GITHUB.BAT
 git_STATUS.BAT
 git_STATUS+PULL+ADD+COMMIT+PUSH.BAT
+MD\
 MSYS_N02________________________________________________________________MSYS.txt
 Project_MSYS_DF14.sublime-project
 Project_MSYS_DF14.sublime-workspace
