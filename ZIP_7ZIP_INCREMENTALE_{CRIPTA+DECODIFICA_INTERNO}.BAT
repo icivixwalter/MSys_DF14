@@ -1,6 +1,6 @@
 @REM  FILE .BAT DI SALVATAGGIO INCREMENTALE CON IL LOG DI CONTROLLO
 
-@REM  cambia questo parametro ---------:    c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF14\
+@REM  cambia questo parametro ---------:    c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF14\
 @REM
 @REM  cambia questo parametro ---------:    _Msys_DF14
 
@@ -89,7 +89,7 @@
 @ECHO. IMPOSTO I $PARAMETRI SU TUTTO IL FILE e qui possono essere cambiati e
 @ECHO. di seguito puoi cambiare questo percorso path per una sostituzione collettiva:
 @ECHO.
-@ECHO. cambia questo parametro ---------:    c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF14\
+@ECHO. cambia questo parametro ---------:    c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF14\
 @ECHO.
 @ECHO. cambia questo parametro ---------:    _Msys_DF14
 @ECHO.
@@ -100,9 +100,9 @@
 @ECHO.
 @ECHO.                                  effetto sostituzione collettivo
 @ECHO. --------------------------------------------------------------------------------------------------------
-@ECHO. LA PATH DI DESTINAZIONE PER I SALVATAGGI     =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF14\%CARTELLA_SALVATAGGI_S%
-@ECHO. LA CARTELLA SALVATAGGI CREATA O ESISTENTE    =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF14\AA_SALVATAGGI\
-@ECHO. LA PATH DI PARTENZA                          =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF14\
+@ECHO. LA PATH DI DESTINAZIONE PER I SALVATAGGI     =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF14\%CARTELLA_SALVATAGGI_S%
+@ECHO. LA CARTELLA SALVATAGGI CREATA O ESISTENTE    =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF14\AA_SALVATAGGI\
+@ECHO. LA PATH DI PARTENZA                          =  c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF14\
 @ECHO. FILE 7ZIP, RAR DI SALVATAGGIO                =  ZIP_SALVATAGGI_Msys_DF14
 @ECHO. LISTA FILE UTILIZZATA                        =  Zip_N70_ElencoFile.txt
 @ECHO. --------------------------------------------------------------------------------------------------------
@@ -113,7 +113,7 @@
 @REM ================================================================================================
 @SET "t=0"
 @SET "CARTELLA_SALVATAGGI_S=AA_SALVATAGGI"
-@SET "PATH_PART_S=c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_DF14\"
+@SET "PATH_PART_S=c:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\02_MODELLO_DF\MSys_DF14\"
 @SET "PATH_DEST_S=%PATH_PART_S%\%CARTELLA_SALVATAGGI_S%"
 @SET "FILE_S=ZIP_SALVATAGGI_Msys_DF14"
 @SET "LISTA_FILE_S=Zip_N70_ElencoFile.txt"
